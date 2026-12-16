@@ -161,7 +161,7 @@
           </p>
         </section>
         <div class="flex gap-4">
-          <a href="#" class="text-gray-400 hover:text-white transition-colors">
+          <a href="https://x.com/emanncode" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">
             <i class="pi pi-twitter text-xl"></i>
           </a>
           <a
@@ -171,7 +171,7 @@
             <i class="pi pi-github text-xl"></i>
           </a>
           <a
-            href="https://www.linkedin.com/in/emann-b66a0b343"
+            href="https://www.linkedin.com/in/emmanuel-olajubaje-86178a42a/"
             class="text-gray-400 hover:text-white transition-colors"
           >
             <i class="pi pi-linkedin text-xl"></i>
