@@ -147,7 +147,7 @@
         <p class="text-gray-400 font-[Gilroy-Regular] text-sm">
           © 2025 FilmRitz. Built by
           <a
-            href="https://emanncode.vercel.app"
+            href="https://emanncode.work"
             target="_blank"
             class="text-filmritz-primary hover:text-filmritz-accent"
             >@EmannCode</a
@@ -165,7 +165,7 @@
             <i class="pi pi-twitter text-xl"></i>
           </a>
           <a
-            href="https://github.com/Emann-Code-01"
+            href="https://github.com/emanncode"
             class="text-gray-400 hover:text-white transition-colors"
           >
             <i class="pi pi-github text-xl"></i>
